@@ -195,3 +195,11 @@ input[type="number"] {
   text-align: center;
   color: #2c2c2c;
 }
+
+/* === Not Found === */
+.not-found {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.2rem;
+  color: #666;
+}
