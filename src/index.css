@@ -56,7 +56,7 @@ nav a:hover {
   padding: 2rem;
 }
 
-/* === Product Card (Glassmorphism) === */
+/* === Product Card === */
 .product-card {
   background: rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(15px);
@@ -171,17 +171,17 @@ button:active {
 
 .cart-item h3 {
   margin-bottom: 0.25rem;
-  color: #2c2c2c; /* readable heading */
+  color: #2c2c2c; 
   font-weight: 600;
 }
 
 .cart-item .price {
-  color: #8b5e3c; /* consistent with product prices */
+  color: #8b5e3c; 
   font-weight: 500;
 }
 
 .cart-item .quantity {
-  color: #555; /* muted for secondary info */
+  color: #555; 
 }
 
 /* === Input fields === */
