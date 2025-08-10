@@ -1,3 +1,6 @@
+import { useDispatch } from "react-redux";
+import { removeFromCart, updateQuantity } from "../redux/cartSlice";
+
 export default function CartItem({ item }) {
   const dispatch = useDispatch();
 
